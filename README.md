@@ -1,4 +1,4 @@
-# DataSigma: Plataforma de Análise e Probabilidade Estatística (V2.0)
+# 🎲 DataSigma: Plataforma de Análise e Probabilidade Estatística (V2.0)
 
 **DataSigma** é uma plataforma de cálculo estatístico interativa e responsiva, projetada para simplificar a análise de dados, desde a entrada até a visualização. Com ela, você pode inserir seus dados de forma intuitiva e obter instantaneamente uma ampla gama de métricas estatísticas, análises e visualizações, tornando a estatística acessível para estudantes, professores e profissionais.
 
@@ -77,6 +77,8 @@ Responsável pela a organização do projeto, UI/UX (Interface do Usuário), est
 **Luiz Brito**:
 
 Responsável pelas funções de cálculo estatístico (pasta calc) em TypeScript, garantindo a precisão dos algoritmos, e contribuiu pela resolução das atividades da disciplina com mock de testes, bem como, deu o pontapé inicial do projeto com TypeScript e HTML: <https://github.com/mgluizbrito/DataSigma>.
+
+<hr>
 
 ## ↪️ Link da Aplicação
 
