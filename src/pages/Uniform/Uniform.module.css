@@ -1,0 +1,174 @@
+.inputCard {
+    background-color: white;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: var(--shadow-light);
+    transition: box-shadow 0.3s ease-in-out;
+    border: 1px solid var(--border-light);
+    font-weight: bold;
+    max-height: 15rem;
+    max-width: 50rem;
+}
+
+.probabilityCard {
+    margin-top: 2rem;
+    background-color: white;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: var(--shadow-light);
+    transition: box-shadow 0.3s ease-in-out;
+    border: 1px solid var(--border-light);
+    font-weight: bold;
+    max-height: 15rem;
+    width: fit-content;
+}
+
+.probabilityInput{
+    display: flex;
+    gap: 10rem;
+}
+
+.inputProb{
+    border: 1px solid var(--border-light);
+    background-color: var(--secondary-blue);
+    color: var(--text-primary-light);
+    padding: 8px 12px;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s ease;
+    width: 10rem;
+    font-size: 1rem;
+    text-align: center;
+}
+
+.inputProb:focus {
+    border-color: var(--primary-blue-light);
+}
+
+.rowInput{
+    display: flex;
+    gap: 1.5rem;
+}
+
+.operators{
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+
+.inputUniform {
+    margin-top: 2rem;
+}
+
+.inputCard:hover {
+    box-shadow: var(--shadow-strong-light);
+}
+
+.outputCard:hover {
+    box-shadow: var(--shadow-strong-light);
+}
+
+.h2 {
+    margin-top: -.3rem;
+    color: var(--text-secondary-light);
+}
+
+.icon {
+    color: var(--text-secondary-light);
+}
+
+.input {
+    border: 1px solid var(--border-light);
+    background-color: var(--secondary-blue);
+    color: var(--text-primary-light);
+    padding: 8px 12px;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s ease;
+    width: fit-content;
+    font-size: 1rem;
+}
+
+.input:focus {
+    border-color: var(--primary-blue-light);
+}
+
+.table-header>div {
+    font-weight: 600;
+    color: var(--primary-blue);
+}
+
+.text {
+    font-size: 1.5rem;
+}
+
+.outputCard {
+    background-color: white;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: var(--shadow-light);
+    transition: box-shadow 0.3s ease-in-out;
+    border: 1px solid var(--border-light);
+    height: fit-content;
+}
+
+.output {
+    gap: 6rem;
+}
+
+.options {
+    margin-top: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    font-weight: 600;
+    font-size: 1.3rem;
+}
+
+.optionMargin {
+    padding: .5rem;
+}
+
+.alignOption {
+    margin-left: 3rem;
+}
+
+.resultCard {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: var(--shadow-light);
+    transition: box-shadow 0.3s ease-in-out;
+    border: 1px solid var(--border-light);
+    height: fit-content;
+}
+
+.results {
+    padding: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.result{
+    margin-top: .3rem;
+    font-size: 1.8rem;
+}
+
+.span {
+    font-size: .8rem;
+    font-weight: bold;
+    color: var(--text-secondary-light);
+}
+
+.select {
+    cursor: pointer;
+    margin-left: -3rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
