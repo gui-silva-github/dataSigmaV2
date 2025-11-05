@@ -1,0 +1,1 @@
+export type InputMethod = 'mean-des-n' | 'xi-fi' | 'li-ls-fi' | 'textarea';
